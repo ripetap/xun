@@ -1,17 +1,17 @@
 {
   "type": "module",
-  "name": "@xulang-org/xun",
+  "name": "@xu-language/xun",
   "version": "0.1.5",
   "description": "XUN (X Unquoted Notation) parser and encoder",
   "license": "SEE LICENSE IN LICENSE",
   "keywords": ["xun", "config", "parser", "unquoted"],
-  "homepage": "https://github.com/xulang-org/xun",
+  "homepage": "https://github.com/xu-language/xun",
   "bugs": {
-    "url": "https://github.com/xulang-org/xun/issues"
+    "url": "https://github.com/xu-language/xun/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/xulang-org/xun.git",
+    "url": "https://github.com/xu-language/xun.git",
     "directory": "javascript"
   },
   "main": "./src/xun.js",

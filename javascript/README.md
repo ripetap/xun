@@ -1,14 +1,14 @@
-# @xulang-org/xun
+# @xu-language/xun
 
-Parser and encoder for [XUN](https://github.com/xulang-org/xun) (X Unquoted Notation).
+Parser and encoder for [XUN](https://github.com/xu-language/xun) (X Unquoted Notation).
 
 ```bash
-npm install @xulang-org/xun
+npm install @xu-language/xun
 ```
 
 ```js
 import { readFileSync, writeFileSync } from "node:fs";
-import { parse, encode } from "@xulang-org/xun";
+import { parse, encode } from "@xu-language/xun";
 
 // Parse
 const doc = parse(readFileSync("config.xun", "utf8"));

@@ -38,6 +38,6 @@ clean:
 
 .PHONY: site site-serve
 site:
-	python3 ../xulang-org/site-kit/build.py --repo . --output site/dist
+	python3 ../website/site-kit/build.py --repo . --output site/dist
 site-serve: site
 	python3 -m http.server 8090 --bind 127.0.0.1 --directory site/dist

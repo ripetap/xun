@@ -2,7 +2,7 @@
 
 > **Maintenance Rule**: This file is audited and updated before every release (and whenever new algorithms, papers, protocols, or technical standards are introduced).
 
-**XUN** (X Unquoted Notation, `github.com/xulang-org/xun`) defines a human-readable configuration notation and multi-language SDKs aligned with the following open standards.
+**XUN** (X Unquoted Notation, `github.com/xu-language/xun`) defines a human-readable configuration notation and multi-language SDKs aligned with the following open standards.
 
 ## Data Encoding, Syntax & Versioning Standards
 

@@ -30,7 +30,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - `testdata/conformance/` shared fixtures (4 valid round-trip fixtures + 16 invalid syntax edge-case fixtures), wired into all 7 language test suites
   - `bench/run_bench.py` cross-language encode/decode throughput benchmark script (`make bench` at repository root)
   - C memory and undefined-behavior checks: `c/Makefile` and root `Makefile` add `test-c-asan` (AddressSanitizer + UndefinedBehaviorSanitizer), integrated into GitHub Actions CI
-  - **New Xu official implementation (`xu/`, `github.com/xulang-org/xun/xu`)**: full support for RFC-0001 / RFC-0002, 20 core tags, custom multiline closers (`|SQL`/`|MD-`/`|MD+`), `PB`/`PiB`, trailing `#` comment stripping, single-buffer `buf` + byte-offset `(lo, hi)` zero-slice parsing, and `O(N)` buffered encoding; wired into `make test-xu`, `bench_xu` (Decode **135.56 MB/s**, Encode **403.53 MB/s**), and GitHub Actions CI
+  - **New Xu official implementation (`xu/`, `github.com/xu-language/xun/xu`)**: full support for RFC-0001 / RFC-0002, 20 core tags, custom multiline closers (`|SQL`/`|MD-`/`|MD+`), `PB`/`PiB`, trailing `#` comment stripping, single-buffer `buf` + byte-offset `(lo, hi)` zero-slice parsing, and `O(N)` buffered encoding; wired into `make test-xu`, `bench_xu` (Decode **135.56 MB/s**, Encode **403.53 MB/s**), and GitHub Actions CI
 
 ### Changed
 

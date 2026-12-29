@@ -190,7 +190,7 @@ def bench_go(tmp: Path, payload: Path, iters: int = 80) -> tuple[float, float]:
     sub = tmp / "go_bench"
     sub.mkdir()
     (sub / "go.mod").write_text(
-        f"module bench\ngo 1.21\nrequire github.com/xulang-org/xun/go v0.0.0\nreplace github.com/xulang-org/xun/go => {go_dir}\n",
+        f"module bench\ngo 1.21\nrequire github.com/xu-language/xun/go v0.0.0\nreplace github.com/xu-language/xun/go => {go_dir}\n",
         encoding="utf-8",
     )
     (sub / "main.go").write_text(
@@ -200,7 +200,7 @@ import (
 	"fmt"
 	"os"
 	"time"
-	xun "github.com/xulang-org/xun/go"
+	xun "github.com/xu-language/xun/go"
 )
 
 func main() {{
@@ -349,7 +349,7 @@ def bench_xu(tmp: Path, payload: Path, iters: int = 80) -> tuple[float, float]:
     xdir = tmp / "xu_bench"
     xdir.mkdir()
     (xdir / "xu.xun").write_text(
-        f'module: xun_bench\nversion: !ver 0.1.0\nrequire:\n  "github.com/xulang-org/xun/xu": file:{ROOT / "xu"}\n',
+        f'module: xun_bench\nversion: !ver 0.1.0\nrequire:\n  "github.com/xu-language/xun/xu": file:{ROOT / "xu"}\n',
         encoding="utf-8",
     )
     (xdir / "main.xu").write_text(
@@ -357,7 +357,7 @@ def bench_xu(tmp: Path, payload: Path, iters: int = 80) -> tuple[float, float]:
 
 #os
 #time
-xun #github.com/xulang-org/xun/xu
+xun #github.com/xu-language/xun/xu
 
 fn fmt_us_as_ms(us int) string {{
     whole := us / 1000

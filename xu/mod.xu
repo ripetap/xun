@@ -1,6 +1,6 @@
-@"github.com/xulang-org/xun/xu"
+@"github.com/xu-language/xun/xu"
 
-// encoding.xun — XUN documents for Xu, compliant with https://github.com/xulang-org/xun
+// encoding.xun — XUN documents for Xu, compliant with https://github.com/xu-language/xun
 // Xu uses a flat pool of parallel arrays inside Doc backed by a single string arena `buf`
 // and integer byte spans [lo, hi) so parsing avoids per-token heap allocations.
 

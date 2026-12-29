@@ -1,4 +1,4 @@
-@"github.com/xulang-org/xun/xu"
+@"github.com/xu-language/xun/xu"
 
 fn is_tag_s_span(s &string, lo int, hi int) bool {
     << hi - lo == 1 && (s[lo] & 255) == 115

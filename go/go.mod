@@ -1,3 +1,3 @@
-module github.com/xulang-org/xun/go
+module github.com/xu-language/xun/go
 
 go 1.21
