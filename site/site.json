@@ -4,7 +4,7 @@
   "domain": "https://xun.xulang.org",
   "repo": "https://github.com/ripetap/xun",
   "version": "0.2.0",
-  "xu_sdk": "0.21.3",
+  "xu_sdk": "0.21.7",
   "category": "standard",
   "status": "active",
   "accent_dark": "#34D399",
