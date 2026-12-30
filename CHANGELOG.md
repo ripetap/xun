@@ -30,7 +30,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - `testdata/conformance/` 共享测试集（4 个合法 round-trip 夹具 + 16 个非法语法边界夹具），已接入全部 7 语言测试套件
   - `bench/run_bench.py` 跨语言编码/解码吞吐基准脚本（根目录支持 `make bench`）
   - C 内存与未定义行为检查：`c/Makefile` 与根目录 `Makefile` 新增 `test-c-asan`（AddressSanitizer + UndefinedBehaviorSanitizer），并接入 GitHub Actions CI
-  - **新增 Xu 语言官方实现（`xu/`，`github.com/xu-language/xun/xu`）**：完整支持 RFC-0001 / RFC-0002、20 种核心 Tag、自定义多行闭合符（`|SQL`/`|MD-`/`|MD+`）、`PB`/`PiB`、行尾 `#` 注释剥离、单缓冲区 `buf` + 字节偏移 `(lo, hi)` 零切片解析与 `O(N)` 缓冲编码，并接入 `make test-xu`、`bench_xu`（Decode **135.56 MB/s**、Encode **403.53 MB/s**）及 GitHub Actions CI
+  - **新增 Xu 语言官方实现（`xu/`，`github.com/ripetap/xun/xu`）**：完整支持 RFC-0001 / RFC-0002、20 种核心 Tag、自定义多行闭合符（`|SQL`/`|MD-`/`|MD+`）、`PB`/`PiB`、行尾 `#` 注释剥离、单缓冲区 `buf` + 字节偏移 `(lo, hi)` 零切片解析与 `O(N)` 缓冲编码，并接入 `make test-xu`、`bench_xu`（Decode **135.56 MB/s**、Encode **403.53 MB/s**）及 GitHub Actions CI
 
 ### Changed
 

@@ -546,13 +546,13 @@ XUN 提供了 7 种语言的标准实现，全面遵循**对称 API 设计**（`
 
 | 语言 | 模块/包路径 | 解码 (Decode / Unmarshal) | 编码 (Encode / Marshal) | 特色能力 | 安装/使用方式 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **JavaScript** | [`@xu-language/xun`](javascript/) | `decode(str)` / `parse(str)` | `encode(obj)` / `stringify(obj)` | 自动识别 `Date`、`unpack` 辅助解包、`toUUID`/`toIP`/`toChar` | `npm install @xu-language/xun` |
-| **Python** | [`xun-format`](python/) | `decode(str)` / `load(fp)` / `loads(str)` | `encode(dict)` / `dump(dict, fp)` / `dumps(dict)` | 原生识别 `datetime`/`UUID`/`ip`，`unpack` 递归解包，`to_timezone`/`to_char` | `pip install git+https://github.com/xu-language/xun.git#subdirectory=python` |
-| **Go** | [`github.com/xu-language/xun/go`](go/) | `xun.Decode(str)` / `xun.Unmarshal(b, &v)` | `xun.Encode(v)` / `xun.Marshal(v)` | 支持 `time.Time`、`net.IP`、Tagged 快捷转换方法（`AsTime`/`AsUUID`/`AsChar` 等） | `go get github.com/xu-language/xun/go` |
-| **Rust** | [`xun`](rust/) | `xun::decode(&str)` / `xun::from_str(&str)` | `xun::encode(&val)` / `xun::to_string(&val)` | 强类型 `Value` 与 `Tagged` 解包方法（`to_datetime`/`to_ip`/`to_uuid`/`to_char`） | `xun = { git = "https://github.com/xu-language/xun", subdirectory = "rust" }` |
+| **JavaScript** | [`@ripetap/xun`](javascript/) | `decode(str)` / `parse(str)` | `encode(obj)` / `stringify(obj)` | 自动识别 `Date`、`unpack` 辅助解包、`toUUID`/`toIP`/`toChar` | `npm install @ripetap/xun` |
+| **Python** | [`xun-format`](python/) | `decode(str)` / `load(fp)` / `loads(str)` | `encode(dict)` / `dump(dict, fp)` / `dumps(dict)` | 原生识别 `datetime`/`UUID`/`ip`，`unpack` 递归解包，`to_timezone`/`to_char` | `pip install git+https://github.com/ripetap/xun.git#subdirectory=python` |
+| **Go** | [`github.com/ripetap/xun/go`](go/) | `xun.Decode(str)` / `xun.Unmarshal(b, &v)` | `xun.Encode(v)` / `xun.Marshal(v)` | 支持 `time.Time`、`net.IP`、Tagged 快捷转换方法（`AsTime`/`AsUUID`/`AsChar` 等） | `go get github.com/ripetap/xun/go` |
+| **Rust** | [`xun`](rust/) | `xun::decode(&str)` / `xun::from_str(&str)` | `xun::encode(&val)` / `xun::to_string(&val)` | 强类型 `Value` 与 `Tagged` 解包方法（`to_datetime`/`to_ip`/`to_uuid`/`to_char`） | `xun = { git = "https://github.com/ripetap/xun", subdirectory = "rust" }` |
 | **Java** | [`org.xulang.xun`](java/) | `Xun.decode(str)` / `Xun.load(path)` | `Xun.encode(map)` / `Xun.dump(map, path)` | 识别 `Instant`/`UUID`/`InetAddress` 等，`toZoneId`/`toChar` | 引入 `java/src` 源码路径 |
 | **C** | [`c/`](c/) | `xun_decode` / `xun_decode_file` | `xun_encode` / `xun_encode_file` | 32KB 块式 bump arena、零正则依赖、容量/时长/版本/UUID/IP 解析器 | 编译 `xun.h` / `xun.c` |
-| **Xu** | [`github.com/xu-language/xun/xu`](xu/) | `xun.decode(&str)` / `xun.parse(&str)` | `xun.encode(&doc)` / `doc.to_xun()` | 零 GC 扁平池化 AST、RFC-0001/0002、全量 20 Core Tag 校验与 $O(N)$ 编码 | 在 `xu.xun` 中引入 `github.com/xu-language/xun/xu` |
+| **Xu** | [`github.com/ripetap/xun/xu`](xu/) | `xun.decode(&str)` / `xun.parse(&str)` | `xun.encode(&doc)` / `doc.to_xun()` | 零 GC 扁平池化 AST、RFC-0001/0002、全量 20 Core Tag 校验与 $O(N)$ 编码 | 在 `xu.xun` 中引入 `github.com/ripetap/xun/xu` |
 
 每一类语言都**完整支持全部 20 种核心 Tag**：解码时严格校验字形、编码时完整往返（`!o`/`!x`/`!unix` 默认保留为 `Tagged` 以无损往返，并可通过 `unpack()` 或 `toNumber()` / `AsInt()` 等提取原生数值）、并且对宿主机语言可原生表示的每一类格式提供解包辅助方法（`n`/`i`/`f`/`b` 直接解为原生数字/布尔，`xb`/`b64` 解为原生字节缓冲，`o`/`x`/`unix`/`d`/`t`/`dt`/`tz`/`du`/`sz`/`ver`/`uuid`/`ip`/`c` 对应上表所列的各语言辅助方法）。
 
@@ -560,7 +560,7 @@ XUN 提供了 7 种语言的标准实现，全面遵循**对称 API 设计**（`
 
 #### JavaScript / TypeScript
 ```js
-import { encode, decode, unpack } from "@xu-language/xun";
+import { encode, decode, unpack } from "@ripetap/xun";
 import { readFileSync, writeFileSync } from "node:fs";
 
 // 解码 / 解析
@@ -601,7 +601,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/xu-language/xun/go"
+	"github.com/ripetap/xun/go"
 )
 
 func main() {
@@ -698,7 +698,7 @@ int main(void) {
 @main
 
 #os
-xun #github.com/xu-language/xun/xu
+xun #github.com/ripetap/xun/xu
 
 fn main() int {
     src := os.read("config.xun") >>> (err) { << 1 }

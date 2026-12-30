@@ -11,9 +11,9 @@ requires-python = ">=3.9"
 license = { text = "MIT" }
 
 [project.urls]
-Homepage = "https://github.com/xu-language/xun"
-Repository = "https://github.com/xu-language/xun"
-Issues = "https://github.com/xu-language/xun/issues"
+Homepage = "https://github.com/ripetap/xun"
+Repository = "https://github.com/ripetap/xun"
+Issues = "https://github.com/ripetap/xun/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

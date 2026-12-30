@@ -4,7 +4,7 @@ version = "0.1.5"
 edition = "2021"
 description = "XUN (X Unquoted Notation) parser and encoder"
 license = "MIT"
-repository = "https://github.com/xu-language/xun"
+repository = "https://github.com/ripetap/xun"
 
 [lib]
 path = "src/lib.rs"

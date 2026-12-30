@@ -1,6 +1,6 @@
-@"github.com/xu-language/xun/xu"
+@"github.com/ripetap/xun/xu"
 
-// encoding.xun — XUN documents for Xu, compliant with https://github.com/xu-language/xun
+// encoding.xun — XUN documents for Xu, compliant with https://github.com/ripetap/xun
 // Xu uses a flat pool of parallel arrays inside Doc backed by a single string arena `buf`
 // and integer byte spans [lo, hi) so parsing avoids per-token heap allocations.
 

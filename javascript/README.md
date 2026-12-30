@@ -1,14 +1,14 @@
-# @xu-language/xun
+# @ripetap/xun
 
-Parser and encoder for [XUN](https://github.com/xu-language/xun) (X Unquoted Notation).
+Parser and encoder for [XUN](https://github.com/ripetap/xun) (X Unquoted Notation).
 
 ```bash
-npm install @xu-language/xun
+npm install @ripetap/xun
 ```
 
 ```js
 import { readFileSync, writeFileSync } from "node:fs";
-import { parse, encode } from "@xu-language/xun";
+import { parse, encode } from "@ripetap/xun";
 
 // Parse
 const doc = parse(readFileSync("config.xun", "utf8"));

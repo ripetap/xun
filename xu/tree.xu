@@ -1,4 +1,4 @@
-@"github.com/xu-language/xun/xu"
+@"github.com/ripetap/xun/xu"
 
 struct KvSpan {
     klo int

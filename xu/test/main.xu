@@ -1,7 +1,7 @@
 @main
 
 #os
-xun #github.com/xu-language/xun/xu
+xun #github.com/ripetap/xun/xu
 
 fn check(cond bool, msg string) {
     if !cond {

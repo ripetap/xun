@@ -1,4 +1,4 @@
 module: xun_test
 version: !ver 0.2.0
 require:
-  "github.com/xu-language/xun/xu": file:..
+  "github.com/ripetap/xun/xu": file:..

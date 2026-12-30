@@ -1,3 +1,3 @@
-module github.com/xu-language/xun/go
+module github.com/ripetap/xun/go
 
 go 1.21

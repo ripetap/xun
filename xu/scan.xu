@@ -1,4 +1,4 @@
-@"github.com/xu-language/xun/xu"
+@"github.com/ripetap/xun/xu"
 
 // Single-pass BOM skip, NUL check, strict UTF-8 validation (ASCII fast path), and line span index.
 fn (d $&Doc) scan_lines() {

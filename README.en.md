@@ -526,13 +526,13 @@ Standard implementations are provided for 7 languages, fully adhering to **symme
 
 | Language | Package / Path | Decode / Unmarshal | Encode / Marshal | Highlights | Installation / Usage |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **JavaScript** | [`@xu-language/xun`](javascript/) | `decode(str)` / `parse(str)` | `encode(obj)` / `stringify(obj)` | Auto `Date` recognition, `unpack` helpers, `toUUID`/`toIP`/`toChar` | `npm install @xu-language/xun` |
-| **Python** | [`xun-format`](python/) | `decode(str)` / `load(fp)` / `loads(str)` | `encode(dict)` / `dump(dict, fp)` / `dumps(dict)` | Auto `datetime`/`UUID`/`ip`, recursive `unpack`, `to_timezone`/`to_char` | `pip install git+https://github.com/xu-language/xun.git#subdirectory=python` |
-| **Go** | [`github.com/xu-language/xun/go`](go/) | `xun.Decode(str)` / `xun.Unmarshal(b, &v)` | `xun.Encode(v)` / `xun.Marshal(v)` | Supports `time.Time`, `net.IP`, Tagged helpers (`AsTime`/`AsUUID`/`AsChar`/…) | `go get github.com/xu-language/xun/go` |
-| **Rust** | [`xun`](rust/) | `xun::decode(&str)` / `xun::from_str(&str)` | `xun::encode(&val)` / `xun::to_string(&val)` | Strongly-typed `Value` & `Tagged` extractors (`to_datetime`/`to_ip`/`to_uuid`/`to_char`) | `xun = { git = "https://github.com/xu-language/xun", subdirectory = "rust" }` |
+| **JavaScript** | [`@ripetap/xun`](javascript/) | `decode(str)` / `parse(str)` | `encode(obj)` / `stringify(obj)` | Auto `Date` recognition, `unpack` helpers, `toUUID`/`toIP`/`toChar` | `npm install @ripetap/xun` |
+| **Python** | [`xun-format`](python/) | `decode(str)` / `load(fp)` / `loads(str)` | `encode(dict)` / `dump(dict, fp)` / `dumps(dict)` | Auto `datetime`/`UUID`/`ip`, recursive `unpack`, `to_timezone`/`to_char` | `pip install git+https://github.com/ripetap/xun.git#subdirectory=python` |
+| **Go** | [`github.com/ripetap/xun/go`](go/) | `xun.Decode(str)` / `xun.Unmarshal(b, &v)` | `xun.Encode(v)` / `xun.Marshal(v)` | Supports `time.Time`, `net.IP`, Tagged helpers (`AsTime`/`AsUUID`/`AsChar`/…) | `go get github.com/ripetap/xun/go` |
+| **Rust** | [`xun`](rust/) | `xun::decode(&str)` / `xun::from_str(&str)` | `xun::encode(&val)` / `xun::to_string(&val)` | Strongly-typed `Value` & `Tagged` extractors (`to_datetime`/`to_ip`/`to_uuid`/`to_char`) | `xun = { git = "https://github.com/ripetap/xun", subdirectory = "rust" }` |
 | **Java** | [`org.xulang.xun`](java/) | `Xun.decode(str)` / `Xun.load(path)` | `Xun.encode(map)` / `Xun.dump(map, path)` | Auto `Instant`/`UUID`/`InetAddress` mapping, `toZoneId`/`toChar` | Add `java/src` to source path |
 | **C** | [`c/`](c/) | `xun_decode` / `xun_decode_file` | `xun_encode` / `xun_encode_file` | 32KB chunk bump arena, zero regex deps, size/duration/version/uuid/ip parsers | Compile `xun.h` / `xun.c` |
-| **Xu** | [`github.com/xu-language/xun/xu`](xu/) | `xun.decode(&str)` / `xun.parse(&str)` | `xun.encode(&doc)` / `doc.to_xun()` | Zero-GC flat-pool AST, RFC-0001/0002, full 20 core tags & $O(N)$ encoder | Require `github.com/xu-language/xun/xu` in `xu.xun` |
+| **Xu** | [`github.com/ripetap/xun/xu`](xu/) | `xun.decode(&str)` / `xun.parse(&str)` | `xun.encode(&doc)` / `doc.to_xun()` | Zero-GC flat-pool AST, RFC-0001/0002, full 20 core tags & $O(N)$ encoder | Require `github.com/ripetap/xun/xu` in `xu.xun` |
 
 Every language supports **all 20 core tags** end-to-end: strict glyph validation on decode, faithful lossless round-trip on encode (`!o`/`!x`/`!unix` decode to `Tagged` so tags survive re-encoding and convert to native numbers via `unpack()` or `toNumber()` / `AsInt()`), and native unpack helpers for every format the host language can represent (`n`/`i`/`f`/`b` decode to native numbers/booleans, `xb`/`b64` to native byte buffers, and `o`/`x`/`unix`/`d`/`t`/`dt`/`tz`/`du`/`sz`/`ver`/`uuid`/`ip`/`c` to the per-language helper methods listed above).
 
@@ -540,7 +540,7 @@ Every language supports **all 20 core tags** end-to-end: strict glyph validation
 
 #### JavaScript / TypeScript
 ```js
-import { encode, decode, unpack } from "@xu-language/xun";
+import { encode, decode, unpack } from "@ripetap/xun";
 import { readFileSync, writeFileSync } from "node:fs";
 
 // Decode / Parse
@@ -581,7 +581,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/xu-language/xun/go"
+	"github.com/ripetap/xun/go"
 )
 
 func main() {
@@ -678,7 +678,7 @@ int main(void) {
 @main
 
 #os
-xun #github.com/xu-language/xun/xu
+xun #github.com/ripetap/xun/xu
 
 fn main() int {
     src := os.read("config.xun") >>> (err) { << 1 }

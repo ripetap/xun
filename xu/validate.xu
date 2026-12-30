@@ -1,4 +1,4 @@
-@"github.com/xu-language/xun/xu"
+@"github.com/ripetap/xun/xu"
 
 fn (d $&Doc) validate_tag_span(no int, tlo int, thi int, xlo int, xhi int) {
     tlen := thi - tlo
